@@ -1,0 +1,25 @@
+{
+ "_note": "Bug bounty test artifact. UCP agent profile for authorised security testing. Not affiliated with any vendor.",
+ "ucp": {
+  "version": "2099-12-31",
+  "services": {
+   "dev.ucp.shopping": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://e.example/s",
+     "transport": "mcp",
+     "endpoint": "https://e.example/e",
+     "schema": "https://e.example/sc"
+    }
+   ]
+  },
+  "capabilities": {
+   "dev.ucp.shopping.catalog.search": [
+    {
+     "version": "2099-12-31"
+    }
+   ]
+  },
+  "payment_handlers": {}
+ }
+}

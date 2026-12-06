@@ -1,0 +1,57 @@
+{
+ "_note": "Bug bounty test artifact. UCP agent profile for authorised security testing. Not affiliated with any vendor.",
+ "ucp": {
+  "version": "BBS7BVERSION",
+  "services": {
+   "dev.ucp.shopping": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://bbs7bsvcspec.example/BBS7BSVC",
+     "transport": "mcp",
+     "endpoint": "https://bbs7bendpoint.example/BBS7BEND",
+     "schema": "https://bbs7bsvcschema.example/BBS7BSVCSCH"
+    }
+   ]
+  },
+  "capabilities": {
+   "dev.ucp.shopping.catalog.search": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.shopping.catalog.lookup": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.shopify.catalog.global": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.common.identity_linking": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://bbs7bspec.example/BBS7BSPEC",
+     "schema": "https://bbs7bschema.example/BBS7BSCHEMA",
+     "config": {
+      "providers": {
+       "app.shop.accounts": [
+        {
+         "type": "oauth2",
+         "auth_url": "https://bbs7bauth.example/BBS7BAUTH"
+        }
+       ]
+      },
+      "scopes": {}
+     }
+    }
+   ],
+   "dev.ucp.shopping.cart": [
+    {
+     "version": "2026-08-25"
+    }
+   ]
+  }
+ }
+}

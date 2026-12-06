@@ -1,0 +1,85 @@
+{
+ "_note": "Bug bounty test artifact. UCP agent profile for authorised security testing. Not affiliated with any vendor.",
+ "ucp": {
+  "version": "2026-08-25",
+  "services": {
+   "dev.ucp.shopping": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://e.example/s",
+     "transport": "mcp",
+     "endpoint": "https://e.example/e",
+     "schema": "https://e.example/sc"
+    }
+   ]
+  },
+  "payment_handlers": {},
+  "capabilities": {
+   "dev.ucp.shopping.catalog.search": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://bbrefl.example/BBREFLSPEC",
+     "schema": "https://bbrefl.example/BBREFLSCH",
+     "config": {
+      "providers": {
+       "app.shop.accounts": [
+        {
+         "type": "oauth2",
+         "auth_url": "https://bbrefl.example/BBREFLAUTH"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "dev.ucp.shopping.catalog.lookup": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.shopify.catalog.global": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.common.identity_linking": [
+    {
+     "version": "2026-08-25"
+    },
+    {
+     "version": "2099-12-31",
+     "config": {
+      "providers": {
+       "app.shop.accounts": [
+        {
+         "type": "oauth2",
+         "auth_url": "https://bbrefl.example/BBVERAUTH"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "DEV.UCP.SHOPPING.CART": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.shopping.cart ": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.shopping.Cart": [
+    {
+     "version": "2026-08-25"
+    }
+   ],
+   "dev.ucp.shopping.cart.": [
+    {
+     "version": "2026-08-25"
+    }
+   ]
+  }
+ }
+}
